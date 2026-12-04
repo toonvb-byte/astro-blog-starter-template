@@ -1,5 +1,5 @@
 -- Amazon offers for /es/mejores/magnesio-complex/ (label check 4 Dec 2026).
--- Generated from src/content/rankings/es/magnesio-complex.md. NOT applied yet: apply by hand to nutrimetrics-db (idempotent). Retailer 2 = Amazon.es (ranking_offers.sql).
+-- Generated from src/content/rankings/es/magnesio-complex.md. Applied to nutrimetrics-db on 2026-12-04 (idempotent). Retailer 2 = Amazon.es (ranking_offers.sql).
 -- Products 9241-9248, offers 244-251. price = 0 means 'not tracked'. VitalNatura is pending its labels and not included.
 PRAGMA foreign_keys = ON;
 
