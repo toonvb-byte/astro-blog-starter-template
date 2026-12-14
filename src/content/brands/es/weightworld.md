@@ -23,12 +23,13 @@ takeaways:
     ranking, y la vitamina D3 2000 UI y la D3 + K2 son segunda y tercera.
   - >-
     **Las cifras del título no son la dosis:** «1432 mg» en el magnesio son
-    1.420 mg de bisglicinato (200 mg de magnesio); «2000 mg» en el omega-3 son
+    1.430 mg de bisglicinato (200 mg de magnesio); «2000 mg» en el omega-3 son
     dos perlas de aceite, con 1.100 mg de EPA + DHA.
   - >-
     **La etiqueta cambia según el país:** la D3 4000 UI dice «1 comprimido al
-    día» en España y «1 cada 4 días» en Alemania. Lee siempre el texto en
-    español del envase que recibes.
+    día» en España y «1 cada 4 días» en Alemania, y la D3 + K2 «1 al día» en
+    España y «1 cada 2 días» en Alemania. Lee siempre el texto en español del
+    envase que recibes.
   - >-
     Detrás está **Comfort Click Ltd**, una empresa del Reino Unido (Sevenoaks,
     Kent) constituida en 2005, con entidades del grupo en la India.
@@ -54,8 +55,8 @@ strengths:
   - 'El colágeno en cápsulas es la cápsula más limpia de su ranking: sin aditivos.'
 weaknesses:
   - 'Títulos con cifras de compuesto o de aceite, no de nutriente: «1432 mg» de magnesio, «2000 mg» de omega-3.'
-  - 'Etiquetas distintas según el país para el mismo producto (dosis de la D3 4000 UI, origen de la D3 en la D3 + K2).'
-  - 'La creatina en comprimidos lleva cinco excipientes, entre ellos talco; el omega-3 dice «IFOS*» sin explicar el asterisco.'
+  - 'Etiquetas distintas según el país para el mismo producto (pauta de la D3 4000 UI y de la D3 + K2).'
+  - 'La creatina en comprimidos lleva cinco excipientes, entre ellos talco; el «IFOS*» del omega-3 se refiere a análisis de la materia prima hechos por el proveedor, no a un certificado del producto.'
 guides: [read-supplement-label, d3-k2, magnesium-forms, omega3-sources, collagen-combos, creatine-guide]
 faq:
   - q: ¿WeightWorld es una marca española?
@@ -72,7 +73,7 @@ faq:
       el título.
   - q: ¿Por qué el magnesio de WeightWorld dice 1432 mg?
     a: >-
-      Porque suma el bisglicinato de magnesio (1.420 mg) y la vitamina B6 (2 mg)
+      Porque suma el bisglicinato de magnesio (1.430 mg) y la vitamina B6 (2 mg)
       de las dos cápsulas. El magnesio que aportan es 200 mg. Ese es el dato que
       debes comparar con otros productos.
   - q: ¿La vitamina D3 4000 UI de WeightWorld es para tomar todos los días?
@@ -102,16 +103,16 @@ sources:
 
 ## Lo que hemos visto en sus etiquetas
 
-**El título vende, la tabla informa.** Es el patrón que más se repite en WeightWorld. El magnesio anuncia «1432 mg por porción»: es la suma del compuesto (1.420 mg de bisglicinato) y de 2 mg de vitamina B6. El magnesio real son 200 mg. El omega-3 se llama «Omega 3 2000 mg»: son dos perlas de 1.000 mg de aceite de anchoa con 660 mg de EPA y 440 mg de DHA. Ninguna de las dos cifras es falsa, pero ninguna es la que debes comparar. Lo explicamos en [cómo leer la etiqueta de un suplemento](/es/guias/como-leer-etiqueta-suplemento/).
+**El título vende, la tabla informa.** Es el patrón que más se repite en WeightWorld. El magnesio anuncia «1432 mg por porción»: es la suma del compuesto (1.430 mg de bisglicinato) y de 2 mg de vitamina B6. El magnesio real son 200 mg. El omega-3 se llama «Omega 3 2000 mg»: son dos perlas de 1.000 mg de aceite de anchoa con 660 mg de EPA y 440 mg de DHA. Ninguna de las dos cifras es falsa, pero ninguna es la que debes comparar. Lo explicamos en [cómo leer la etiqueta de un suplemento](/es/guias/como-leer-etiqueta-suplemento/).
 
 **La misma referencia, otra etiqueta.** WeightWorld vende los mismos productos en varios países y no siempre con el mismo texto:
 
 | Producto | En España | En Alemania |
 |---|---|---|
 | Vitamina D3 4000 UI | 1 comprimido al día (100 µg) | 1 comprimido cada 4 días |
-| Vitamina D3 + K2 | D3 de lanolina | D3 vegana, de líquenes |
+| Vitamina D3 + K2 | 1 comprimido al día (50 µg) | 1 comprimido cada 2 días |
 
-En el primer caso la diferencia es de cuatro veces la dosis. Puntuamos siempre la etiqueta del mercado español y te recomendamos lo mismo: lee el envase que recibes.
+En el primer caso la diferencia es de cuatro veces la dosis. En la D3 + K2, la ficha alemana de una tienda online decía que la D3 era vegana, de líquenes; la etiqueta alemana que nos ha enviado la marca (diciembre de 2026) dice lanolina, igual que la española, y «vegetariano». Puntuamos siempre la etiqueta del mercado español y te recomendamos lo mismo: lee el envase que recibes.
 
 **Dónde acierta.** El bisglicinato de magnesio + B6 es el número 1 de su ranking: 200 mg de magnesio al día, dentro del máximo de la EFSA para suplementos, con una proporción de magnesio (14 %) que encaja con bisglicinato puro y sin más aditivo que la cápsula. La vitamina D3 2000 UI da 50 µg al día en un envase de 400 comprimidos.
 

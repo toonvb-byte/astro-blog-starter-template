@@ -237,18 +237,19 @@ products:
     limitLevel: ok
     pack: 240 perlas = 120 días
     additives: Acetato de vitamina E, gelatina bovina, glicerina, agua
-    extras: «IFOS*» con asterisco en el título.
+    extras: «IFOS*» en el título; según la etiqueta, análisis IFOS de la materia prima hechos por el proveedor.
     scores: { dose: 9, form: 7, label: 7, additives: 9, practical: 8 }
-    summary: 'El superventas: buena dosis, con un IFOS que no se explica.'
+    summary: 'El superventas: buena dosis, con un IFOS que no es del producto.'
     verdict: >-
       El omega-3 más vendido de Amazon.es da 1.100 mg de EPA + DHA en 2 perlas
       y dura cuatro meses. El aceite tiene un 55 % de omega-3. El título dice
-      «IFOS*» con un asterisco que la ficha no aclara, así que no sabemos si el
-      certificado es del producto o de la materia prima. La gelatina es bovina
+      «IFOS*», y la etiqueta explica el asterisco: se basa en análisis IFOS por
+      lotes del aceite de partida, hechos por el proveedor, no en un
+      certificado del producto terminado. La gelatina es bovina
       y la vitamina E es la forma sintética (acetato), habitual y sin problema.
     goodFor: Quien quiere una dosis alta en un envase de cuatro meses.
     skipIf: Quieres un certificado IFOS claro del propio producto.
-    catch: '«IFOS*»: el asterisco no se explica en la ficha.'
+    catch: '«IFOS*»: son análisis de la materia prima del proveedor, no un certificado del producto.'
     source: https://www.amazon.es/dp/B084G5XC29
     sourceLabel: ficha de Amazon.es
   - id: nutravita

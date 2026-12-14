@@ -124,7 +124,7 @@ products:
     asin: B091GB1NP1
     brand: WeightWorld
     name: Vitamina D3 + K2 (365 comprimidos)
-    form: D3 + K2 MK-7
+    form: D3 (de lanolina) + K2 MK-7
     daily: 50 µg de D3 + 200 µg de K2
     dailyNote: 1 comprimido al día (etiqueta en español)
     nrv: D3 1.000 % · K 267 %
@@ -139,15 +139,15 @@ products:
       Un comprimido al día aporta 50 µg de D3 y 200 µg de K2 MK-7, la dosis de
       K2 más alta del ranking. No hay un máximo oficial para la K2, pero más
       tampoco tiene ninguna ventaja demostrada. El envase dura un año. Le
-      restan las incoherencias: la ficha española dice que la D3 viene de la
-      lanolina y la alemana que es vegana, de líquenes; y la pauta en Alemania
-      es un comprimido cada dos días. No sabemos cuál de las dos fichas está al
-      día, y por eso baja en etiqueta.
+      resta la pauta: en Alemania el mismo producto indica un comprimido cada
+      dos días, y por eso baja en etiqueta. La D3 viene de la lanolina, así que
+      es vegetariano pero no vegano; la etiqueta alemana que nos envió la marca
+      lo confirma.
     goodFor: Quien quiere D3 con K2 y un envase de un año.
-    skipIf: Tomas anticoagulantes o necesitas saber si la D3 es vegana.
+    skipIf: Tomas anticoagulantes o eres vegano.
     catch: >-
-      La D3 aparece como de lanolina en España y como vegana (de líquenes) en
-      Alemania.
+      En España «1 comprimido al día»; en Alemania, el mismo producto, uno cada
+      dos días.
     source: https://www.amazon.es/dp/B091GB1NP1
     sourceLabel: ficha de Amazon.es
   - id: solgar-2200

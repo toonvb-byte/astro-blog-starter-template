@@ -23,7 +23,7 @@ takeaways:
     und EFSA.
   - >-
     Achte auf **elementares Magnesium**, nicht auf das Gewicht der Verbindung:
-    1.420 mg Bisglycinat sind 200 mg Magnesium.
+    1.430 mg Bisglycinat sind 200 mg Magnesium.
   - >-
     Vier der sieben liefern **300 mg oder mehr** pro Tag. Mit einer Kapsel
     weniger bleibst du bei allen vier unter 250 mg.
@@ -102,7 +102,7 @@ products:
     asin: B0CKFHG8NQ
     brand: WeightWorld
     name: Magnesium Bisglycinat + B6 (180 Kapseln)
-    form: Magnesiumbisglycinat (1.420 mg pro Tagesdosis)
+    form: Magnesiumbisglycinat (1.430 mg pro Tagesdosis)
     daily: 200 mg Magnesium + 2 mg Vitamin B6
     dailyNote: 2 Kapseln täglich
     nrv: 53 %
@@ -114,7 +114,7 @@ products:
     scores: { dose: 10, form: 10, label: 6, additives: 9, practical: 8 }
     summary: Volle Dosis unter dem Grenzwert, aber ein irreführender Titel.
     verdict: >-
-      WeightWorld liefert 200 mg Magnesium aus 1.420 mg Bisglycinat – genau die
+      WeightWorld liefert 200 mg Magnesium aus 1.430 mg Bisglycinat – genau die
       14 %, die reines Bisglycinat hergibt – plus 2 mg Vitamin B6. Außer der
       Kapselhülle gibt es keine Zusatzstoffe, und die Dose reicht drei Monate.
       Punkte kostet der Titel: Die groß gedruckten „1432 mg pro Portion“ sind
@@ -123,7 +123,7 @@ products:
     goodFor: Wer 200 mg pro Tag will und B6 gleich mitnehmen möchte.
     skipIf: Du nimmst schon ein Präparat mit Vitamin B6.
     catch: >-
-      „1432 mg pro Portion“: 1.420 mg Bisglycinat plus 2 mg B6. Magnesium sind
+      „1432 mg pro Portion“: 1.430 mg Bisglycinat plus 2 mg B6. Magnesium sind
       200 mg.
     source: https://www.amazon.de/dp/B0CKFHG8NQ
     sourceLabel: Amazon.de-Produktseite
