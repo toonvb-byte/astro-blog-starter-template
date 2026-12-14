@@ -214,14 +214,14 @@ products:
     asin: B091GB1NP1
     brand: WeightWorld
     name: Vitamin D3 K2 (365 Tabletten)
-    form: D3 (laut deutscher Seite vegan, aus Flechten) + K2 MK-7
+    form: D3 aus Lanolin (vegetarisch) + K2 MK-7
     daily: Ø 25 µg D3 + 100 µg K2
     dailyNote: 1 Tablette (50 µg D3 + 200 µg K2) jeden 2. Tag
-    nrv: pro Tablette D3 1.000 % · K 267 %
+    nrv: pro Tablette D3 1.000 % · K 266 %
     limit: Im Schnitt über der BfR-Empfehlung (20 µg)
     limitLevel: above
     pack: 365 Tabletten = 730 Tage
-    additives: Calciumcarbonat, Reisextrakt, mikrokristalline Cellulose, Siliciumdioxid, HPMC, Carnaubawachs
+    additives: Mikrokristalline Cellulose, Reisextrakt, Siliciumdioxid
     scores: { dose: 6, form: 7, label: 6, additives: 7, practical: 6 }
     summary: Kürzerer Abstand als die Fünf-Tages-Tabletten, aber widersprüchliche Angaben.
     verdict: >-
@@ -229,11 +229,11 @@ products:
       Einnahme als die Fünf-Tages-Tabletten, und die K2-Menge ist mit im
       Schnitt 100 µg pro Tag die höchste im Vergleich – ohne belegten Vorteil.
       Abzüge gibt es für die Angaben: Dieselbe Packung heißt in Spanien „eine
-      Tablette täglich“, und die spanische Seite nennt Lanolin als D3-Quelle,
-      die deutsche Flechten. Dazu kommen sechs Hilfsstoffe, mehr als bei
-      den meisten anderen.
+      Tablette täglich“. Die D3 stammt laut deutschem Etikett aus Lanolin
+      (Schafwolle), die Tablette ist also vegetarisch, nicht vegan. Dazu
+      kommen drei Hilfsstoffe.
     goodFor: Wer Tabletten will und einen Zwei-Tages-Rhythmus einhalten kann.
-    skipIf: Du willst eindeutige Angaben zur Herkunft der D3 oder eine schlanke Rezeptur.
+    skipIf: Du lebst vegan oder nimmst Gerinnungshemmer.
     catch: >-
       In Spanien „1 Tablette täglich“ (50 µg pro Tag), in Deutschland jeden
       zweiten Tag. Halte dich an die deutsche Empfehlung.
