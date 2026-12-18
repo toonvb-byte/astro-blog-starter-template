@@ -20,12 +20,10 @@ Check this table first. When a date has passed, find the outcome. If there is on
 
 | Date | What | Items / data to update |
 | --- | --- | --- |
-| 3 Dec 2026 | BVL annual press conference "Lebensmittelsicherheit in Deutschland" (cinnamon, toys, olives announced) | new DE item only if supplement results are included |
-| 7 Dec 2026 | EU standstill ends for the Dutch herbal decree (ashwagandha leaf ban) | `nl-herbal-decree` (EN/ES/DE), `src/data/legal-status/ashwagandha.json` |
-| 8 Dec 2026 | UK Committee on Toxicity meeting (ashwagandha statement pending) | new UK item if a statement is published; `ashwagandha.json` UK row |
-| monthly | UK-EU SPS agreement (agreed 20 Nov 2026, due to apply 1 March 2028): legal text, European Partnership Bill (introduced in the Commons 26 Nov 2026, Bill 193; next: second reading), the government's "targeted consultation" on food and feed law (not launched on 26 Nov), DHSC/FSA guidance on GB health claims and supplements, FSA CBD authorisations | `uk-eu-sps-agreed` (EN; update or new item if GB-only claims, supplement forms or CBD rules change, or the first GB CBD authorisation lands), guides `eu-health-claims` and `supplement-limits-europe` (EN) |
+| 2 Feb 2027 | UK Committee on Toxicity meeting (ashwagandha: fourth draft statement discussed 8 Dec 2026, still reserved) | new UK item if a statement is published; `ashwagandha.json` GB row (watch date set) |
+| monthly | UK-EU SPS agreement (agreed 20 Nov 2026, due to apply 1 March 2028): legal text, European Partnership Bill (introduced in the Commons 26 Nov 2026, Bill 193; second reading reported 7 Dec 2026 by ITV/LexisNexis, not yet read from a primary source; next: committee stage), the government's "targeted consultation" on food and feed law (not launched on 26 Nov), DHSC/FSA guidance on GB health claims and supplements, FSA CBD authorisations | `uk-eu-sps-agreed` (EN; update or new item if GB-only claims, supplement forms or CBD rules change, or the first GB CBD authorisation lands), guides `eu-health-claims` and `supplement-limits-europe` (EN) |
 | monthly | European Commission initiative page on EU maximum levels for vitamins and minerals | `eu-max-levels-delay` (EN/ES/DE) if the timeline changes |
-| each run | Official Journal: Commission regulations banning monacolins from red yeast rice (EP objection failed 8 Oct 2026) and HAD plants (senna, rhubarb, buckthorn; scrutiny ended 15 Oct 2026), both not yet published on 1 Dec (europalov.no: both still drafts) | new EU item when published; tell the owner, because the guide `red-yeast-rice` (EN/ES/DE) says publication is still pending |
+| each run | Official Journal: Commission regulation banning HAD plants (senna, rhubarb, buckthorn; scrutiny ended 15 Oct 2026), not yet published on 18 Dec (monacolin ban published 9 Dec as Regulation (EU) 2026/2677, covered by `eu-red-yeast-rice-ban`) | new EU item when published |
 
 ## 3. Where to look
 
