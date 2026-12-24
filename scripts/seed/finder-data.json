@@ -1821,7 +1821,8 @@
         "en": "L-theanine 150 mg",
         "es": "L-teanina 150 mg",
         "de": "L-Theanin 150 mg"
-      }
+      },
+      "excluded": "Discontinued at the shop we linked to; not found in stock in Spain (24 Dec 2026)."
     },
     {
       "id": "norsan-omega3-total",
@@ -3426,6 +3427,43 @@
         "en": "Coenzyme Q10 100 mg",
         "es": "Coenzima Q10 100 mg",
         "de": "Coenzym Q10 100 mg"
+      }
+    },
+    {
+      "id": "hsn-l-teanina",
+      "brand": "HSN (Essential Series)",
+      "name": "L-Teanina 250 mg",
+      "dose": {
+        "en": "1 capsule a day",
+        "es": "1 cápsula al día",
+        "de": "1 Kapsel täglich"
+      },
+      "pack": "120 caps",
+      "vegan": true,
+      "markets": {
+        "ES": "verified"
+      },
+      "ingredients": [
+        {
+          "i": "l_theanine",
+          "amt": 250,
+          "form": "from green tea leaf extract"
+        }
+      ],
+      "source": "https://www.hsnstore.com/marcas/essential-series/l-teanina-250mg-120-veg-caps",
+      "checked": "2026-12-24",
+      "offers": {
+        "ES": [
+          {
+            "id": 20129,
+            "label": "hsnstore.com"
+          }
+        ]
+      },
+      "names": {
+        "en": "L-theanine 250 mg",
+        "es": "L-teanina 250 mg",
+        "de": "L-Theanin 250 mg"
       }
     }
   ]
