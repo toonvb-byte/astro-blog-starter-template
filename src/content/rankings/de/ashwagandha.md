@@ -16,14 +16,15 @@ hubKey: ashwagandha
 market: DE
 author: Toon Van Buylaere
 publishDate: 2026-10-30
+updatedDate: 2026-12-18
 checked: 2026-10-30
 takeaways:
   - >-
     **Nicht für alle:** Das BfR rät Schwangeren, Stillenden, Kindern und
     Menschen mit Lebererkrankungen ab, weil sich keine sichere Tagesmenge
     ableiten lässt. In Dänemark ist Ashwagandha in Nahrungsergänzungsmitteln
-    verboten, die Niederlande planen ein Verbot von Ashwagandha-Blatt
-    (Konsultation bis 7. Dezember 2026).
+    verboten; die Niederlande haben ihren Entwurf für ein Verbot von
+    Ashwagandha-Blatt im Dezember 2026 zurückgezogen.
   - >-
     **Unsere Nr. 1: natural elements Bio-Ashwagandha (KSM-66).** 600 mg
     standardisierter Wurzelextrakt mit 30 mg Withanoliden – die Dosis der
@@ -388,8 +389,8 @@ facts:
   - label: Dänemark
     value: In NEM verboten (2023)
   - label: Niederlande
-    value: Entwurf für Blatt-Verbot
-    note: Konsultation bis 7. Dezember 2026.
+    value: Entwurf für Blatt-Verbot zurückgezogen (Dez. 2026)
+    note: Das RIVM rät weiterhin von der Einnahme ab.
 cautions:
   - >-
     **Schwangerschaft und Stillzeit, Kinder, Lebererkrankung:** nicht

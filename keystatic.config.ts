@@ -8,9 +8,9 @@ import { KIND_LABEL, NEWS_KINDS, NEWS_REGIONS, REGION_LABEL } from "./src/lib/ne
  */
 
 const CATEGORIES = {
-	en: ["Buying guide", "Explainer", "Deals", "Sports nutrition", "Sleep & stress", "Health devices", "Food first"],
-	es: ["Guía de compra", "Explicación", "Ofertas", "Nutrición deportiva", "Sueño y estrés", "Dispositivos de salud", "Comer bien"],
-	de: ["Kaufberatung", "Erklärung", "Angebote", "Sporternährung", "Schlaf & Stress", "Gesundheitsgeräte", "Gut essen"],
+	en: ["Buying guide", "Explainer", "Deals", "Sports nutrition", "Movement and fitness", "Sleep & stress", "Health devices", "Food first"],
+	es: ["Guía de compra", "Explicación", "Ofertas", "Nutrición deportiva", "Movimiento y fitness", "Sueño y estrés", "Dispositivos de salud", "Comer bien"],
+	de: ["Kaufberatung", "Erklärung", "Angebote", "Sporternährung", "Bewegung und Fitness", "Schlaf & Stress", "Gesundheitsgeräte", "Gut essen"],
 };
 const GUIDES_SEGMENT = { en: "guides", es: "guias", de: "ratgeber" };
 

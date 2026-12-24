@@ -10,7 +10,7 @@
   "es": "La ashwagandha en complementos alimenticios, por país",
   "de": "Ashwagandha in Nahrungsergänzungsmitteln nach Land"
  },
- "checked": "2026-11-04",
+ "checked": "2026-12-18",
  "guide": {
   "en": "ashwagandha-eu-legal-status",
   "es": "ashwagandha-para-que-sirve",
@@ -18,15 +18,7 @@
  },
  "watch": [
   {
-   "date": "2026-12-07",
-   "text": {
-    "en": "End of the EU standstill period for the Dutch draft decree",
-    "es": "Fin del periodo de statu quo de la UE para el proyecto neerlandés",
-    "de": "Ende der EU-Stillhaltefrist für den niederländischen Entwurf"
-   }
-  },
-  {
-   "date": "2026-12-08",
+   "date": "2027-02-02",
    "text": {
     "en": "Next meeting of the UK Committee on Toxicity",
     "es": "Próxima reunión del Comité de Toxicidad británico",
@@ -52,16 +44,24 @@
   },
   {
    "code": "NL",
-   "status": "draft",
+   "status": "warning",
    "rule": {
-    "en": "RIVM advises against using it (2024). A draft decree would ban ashwagandha in supplements and herbal preparations except the root, and require warnings on root products (pregnancy, breastfeeding, liver and thyroid problems). The EU standstill period ends on 7 December 2026.",
-    "es": "El RIVM desaconseja su uso (2024). Un proyecto de decreto prohibiría la ashwagandha en complementos y preparados de plantas salvo la raíz, y exigiría advertencias en los productos de raíz (embarazo, lactancia, problemas de hígado y tiroides). El periodo de statu quo de la UE termina el 7 de diciembre de 2026.",
-    "de": "Das RIVM rät von der Einnahme ab (2024). Ein Verordnungsentwurf verbietet Ashwagandha in NEM und Kräuterzubereitungen außer der Wurzel und verlangt Warnhinweise bei Wurzelprodukten (Schwangerschaft, Stillzeit, Leber- und Schilddrüsenprobleme). Die EU-Stillhaltefrist endet am 7. Dezember 2026."
+    "en": "RIVM advises against using it (2024). A draft decree that would have banned ashwagandha in supplements and herbal preparations except the root, with warnings on root products, was withdrawn when the EU standstill period ended on 7 December 2026. No new restriction applies so far.",
+    "es": "El RIVM desaconseja su uso (2024). Un proyecto de decreto que habría prohibido la ashwagandha en complementos y preparados de plantas salvo la raíz, con advertencias en los productos de raíz, se retiró al terminar el periodo de statu quo de la UE el 7 de diciembre de 2026. Por ahora no se aplica ninguna restricción nueva.",
+    "de": "Das RIVM rät von der Einnahme ab (2024). Ein Verordnungsentwurf, der Ashwagandha in NEM und Kräuterzubereitungen außer der Wurzel verboten und Warnhinweise bei Wurzelprodukten verlangt hätte, wurde zum Ende der EU-Stillhaltefrist am 7. Dezember 2026 zurückgezogen. Eine neue Einschränkung gilt bisher nicht."
    },
    "sources": [
     {
      "title": "RIVM — Risk assessment of herbal preparations containing Withania somnifera (2024)",
      "url": "https://www.rivm.nl/publicaties/risk-assessment-of-herbal-preparations-containing-withania-somnifera-ashwagandha"
+    },
+    {
+     "title": "European Commission TRIS — Notification 2026/0486/NL (standstill end 7 December 2026, withdrawn)",
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/notification/28581"
+    },
+    {
+     "title": "Nutritional Outlook — Netherlands withdraws draft decree on ashwagandha (15 December 2026)",
+     "url": "https://www.nutritionaloutlook.com/view/netherlands-withdraws-draft-decree-limited-ashwagandha-root-herbal-preparations"
     },
     {
      "title": "NutraIngredients — Ashwagandha targeted under proposed Dutch supplement rules (October 2026)",
@@ -71,7 +71,8 @@
      "title": "SupplySide — Ashwagandha regulation around the world: FAQ (October 2026)",
      "url": "https://www.supplysidesj.com/supply-chain/ashwagandha-regulation-root-leaf-faq"
     }
-   ]
+   ],
+   "checked": "2026-12-18"
   },
   {
    "code": "SE",
@@ -147,9 +148,9 @@
    "code": "GB",
    "status": "warning",
    "rule": {
-    "en": "Legal as a food supplement. The FSA advises pregnant women and people with liver conditions to avoid it; its Committee on Toxicity is reviewing safety and has not published a final statement yet.",
-    "es": "Legal como complemento. La FSA aconseja a embarazadas y personas con problemas de hígado que la eviten; su Comité de Toxicidad revisa la seguridad y aún no ha publicado una conclusión.",
-    "de": "Als Nahrungsergänzungsmittel legal. Die FSA rät Schwangeren und Menschen mit Lebererkrankungen ab; ihr Toxikologie-Ausschuss (COT) prüft die Sicherheit und hat noch keine abschließende Stellungnahme veröffentlicht."
+    "en": "Legal as a food supplement. The FSA advises pregnant women and people with liver conditions to avoid it; its Committee on Toxicity discussed a fourth draft statement on 8 December 2026 and has not published a final statement yet.",
+    "es": "Legal como complemento. La FSA aconseja a embarazadas y personas con problemas de hígado que la eviten; su Comité de Toxicidad debatió un cuarto borrador el 8 de diciembre de 2026 y aún no ha publicado una conclusión.",
+    "de": "Als Nahrungsergänzungsmittel legal. Die FSA rät Schwangeren und Menschen mit Lebererkrankungen ab; ihr Toxikologie-Ausschuss (COT) hat am 8. Dezember 2026 einen vierten Entwurf beraten und noch keine abschließende Stellungnahme veröffentlicht."
    },
    "sources": [
     {
@@ -159,6 +160,10 @@
     {
      "title": "UK Parliament — Written question on ashwagandha food supplements (answered 20 April 2026)",
      "url": "https://www.parallelparliament.co.uk/question/127069/complementary-medicine-safety"
+    },
+    {
+     "title": "UK Committee on Toxicity — 8 December 2026 meeting (fourth draft statement on ashwagandha, reserved)",
+     "url": "https://www.gov.uk/government/publications/8th-december-2026-committee-on-toxicity-meeting"
     }
    ]
   },

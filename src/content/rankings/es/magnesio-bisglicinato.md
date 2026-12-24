@@ -21,7 +21,7 @@ takeaways:
     dentro del máximo de la EFSA, y la etiqueta permite comprobar que es
     bisglicinato puro.
   - >-
-    Mira el **magnesio elemental**, no el peso del compuesto: 1.420 mg de
+    Mira el **magnesio elemental**, no el peso del compuesto: 1.430 mg de
     bisglicinato son 200 mg de magnesio.
   - >-
     Tres de los seis dan **300 mg o más al día**, por encima de los 250 mg que
@@ -75,7 +75,7 @@ products:
     asin: B0CKFHG8NQ
     brand: WeightWorld
     name: Bisglicinato de Magnesio + B6 (180 cápsulas)
-    form: Bisglicinato de magnesio (1.420 mg por dosis)
+    form: Bisglicinato de magnesio (1.430 mg por dosis)
     daily: 200 mg de magnesio + 2 mg de vitamina B6
     dailyNote: 2 cápsulas al día
     nrv: 53 %
@@ -88,7 +88,7 @@ products:
     summary: La dosis justa, bisglicinato comprobable y un envase de tres meses.
     verdict: >-
       Es el único del ranking que combina una dosis dentro del límite de la
-      EFSA con una etiqueta que permite hacer la cuenta: 1.420 mg de
+      EFSA con una etiqueta que permite hacer la cuenta: 1.430 mg de
       bisglicinato para 200 mg de magnesio, exactamente el 14 % que tiene el
       bisglicinato puro. No lleva antiaglomerantes ni rellenos, solo la cápsula,
       y el envase da para 90 días. Lo que le resta puntos es el título: los
@@ -102,7 +102,7 @@ products:
       Ya tomas un multivitamínico o un complejo B con vitamina B6, o prefieres
       magnesio solo.
     catch: >-
-      «1432 mg por porción» en el título: son 1.420 mg de bisglicinato más 2 mg
+      «1432 mg por porción» en el título: son 1.430 mg de bisglicinato más 2 mg
       de B6. El magnesio son 200 mg.
     source: https://www.amazon.es/dp/B0CKFHG8NQ
     sourceLabel: ficha de Amazon.es
