@@ -1740,15 +1740,11 @@
         "es": "1 cápsula al día",
         "de": "1 Kapsel täglich"
       },
-      "pack": "30 caps",
+      "pack": "30/90 caps",
       "markets": {
         "ES": "likely",
         "DE": "likely",
         "UK": "verified"
-      },
-      "price": {
-        "amt": 8.99,
-        "where": "myprotein.at (sale)"
       },
       "ingredients": [
         {
@@ -1764,18 +1760,18 @@
           "de": "Der Shop gibt 500 mg pro Kapsel an – ungewöhnlich für KSM-66 (meist 300 oder 600 mg). Etikett erneut prüfen."
         }
       ],
-      "source": "https://www.myprotein.at/p/sporternahrung/ksm-66-ashwagandha-kapseln/12883259",
+      "source": "https://de.myprotein.com/p/sporternahrung/ksm-66-ashwagandha-kapseln/12883259/",
       "offers": {
         "ES": [
           {
             "id": 20018,
-            "label": "myprotein.at"
+            "label": "myprotein.es"
           }
         ],
         "DE": [
           {
             "id": 20019,
-            "label": "myprotein.at"
+            "label": "de.myprotein.com"
           }
         ],
         "UK": [
