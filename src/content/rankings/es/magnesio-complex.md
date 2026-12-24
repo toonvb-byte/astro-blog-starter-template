@@ -8,43 +8,44 @@ dek: >-
   Hemos revisado la etiqueta de los magnesios «complex» más vendidos en
   Amazon.es, las mezclas de citrato, bisglicinato, malato y otras formas:
   cuánto magnesio aportan de verdad, qué forma pesa más en la mezcla y si las
-  cifras cuadran. Adelanto: a la dosis que recomiendan, casi todos pasan de los
-  250 mg que la EFSA considera seguros desde suplementos.
+  cifras cuadran. Adelanto: a la dosis máxima que recomiendan, los ocho pasan de
+  los 250 mg que la EFSA considera seguros desde suplementos.
 name: Magnesio complex
 rankingKey: magnesium-complex
 hubKey: magnesium
 market: ES
 author: Toon Van Buylaere
-publishDate: 2026-12-04
+publishDate: 2026-12-24
 checked: 2026-12-04
-draft: true
+draft: false
 takeaways:
   - >-
-    **Mejor en general: NUTRALIE.** Citrato y bisglicinato con los mg de cada
-    sal y el magnesio elemental declarados, y la única que te deja quedarte en
-    unos 200 mg al día con 2 cápsulas.
+    **Mejor en general: Zenement.** Cinco sales orgánicas sin óxido, un solo
+    aditivo aparte de la cápsula y una ficha sin promesas. Su dosis completa
+    es alta (360 mg); con 2 cápsulas en vez de 3 son 240 mg.
   - >-
-    **Siete de los ocho dan más de 300 mg al día** a la dosis recomendada, por
+    **Los ocho dan más de 300 mg al día** a la dosis máxima recomendada, por
     encima de los 250 mg que la EFSA considera seguros desde suplementos. Más
     magnesio no es mejor: por encima de ese nivel aumentan las heces blandas.
   - >-
     Las cifras grandes del frente («2145 mg», «3000 mg») son **peso del
     compuesto**, no magnesio. Busca «magnesio elemental» en la tabla.
   - >-
-    Dos de la lista llevan **óxido de magnesio**, la forma más barata y la que
-    peor se absorbe. En natural elements es el primer ingrediente.
+    natural elements lleva **óxido de magnesio**, la forma más barata y la que
+    peor se absorbe, como primer ingrediente. Las sales «tamponadas» de
+    WeightWorld también podrían llevarlo: la ficha no lo detalla.
 picks:
   - label: Mejor en general
-    product: nutralie
-    why: >-
-      Etiqueta con los mg de citrato y de bisglicinato y el magnesio elemental
-      que aporta cada uno. Con 2 cápsulas tomas unos 200 mg, dentro del límite
-      de la EFSA.
-  - label: Sin óxido y con etiqueta limpia
     product: zenement
     why: >-
       Cinco sales orgánicas, nada de óxido y solo declaraciones autorizadas.
       Con 2 cápsulas en vez de 3 te quedas en 240 mg.
+  - label: Dosis más fácil de ajustar
+    product: nutralie
+    why: >-
+      Etiqueta con los mg de citrato y de bisglicinato y el magnesio elemental
+      que aporta cada uno. La propia etiqueta permite 2 cápsulas, unos 200 mg,
+      dentro del límite de la EFSA.
   - label: Si quieres el mínimo de aditivos
     product: natural-elements
     why: >-
@@ -89,7 +90,7 @@ products:
     pack: 120 cápsulas = 40 días (60 con 2 al día)
     additives: Celulosa microcristalina, estearato de magnesio, dióxido de silicio
     extras: Vitamina C, vitamina B5 y vitamina B6 (cantidades no indicadas en la ficha). Vegano.
-    scores: { dose: 7, form: 9, label: 6, additives: 6, practical: 5 }
+    scores: { dose: 5, form: 9, label: 6, additives: 6, practical: 5 }
     summary: La etiqueta más comprobable de la lista y la única dosis que se puede ajustar por debajo de 250 mg.
     verdict: >-
       Declara 1.545 mg de citrato y 600 mg de bisglicinato, y cuánto magnesio
@@ -359,10 +360,10 @@ faq:
   - q: ¿Cuál es el mejor magnesio complex?
     a: >-
       Con nuestros criterios (dosis, forma, etiqueta, aditivos y uso práctico),
-      NUTRALIE queda primero: declara cuánto citrato y bisglicinato lleva y te
-      permite quedarte en unos 200 mg con 2 cápsulas. Si quieres una mezcla sin
-      óxido y sin promesas, Zenement; si quieres el mínimo de aditivos, natural
-      elements.
+      Zenement queda primero: cinco sales orgánicas sin óxido, pocos aditivos y
+      una ficha sin promesas. Si quieres una etiqueta que permita quedarte en
+      unos 200 mg con 2 cápsulas, NUTRALIE; si quieres el mínimo de aditivos,
+      natural elements.
   - q: ¿Es mejor un magnesio complex que un bisglicinato?
     a: >-
       No necesariamente. El citrato y el bisglicinato se absorben bien los dos;
@@ -374,7 +375,7 @@ faq:
     a: >-
       Cuenta el magnesio elemental, no el peso de las sales. La EFSA considera
       seguros hasta 250 mg de magnesio al día desde suplementos para adultos.
-      Casi todos los complex de la lista superan esa cifra a la dosis
+      Los ocho complex de la lista superan esa cifra a la dosis máxima
       recomendada: puedes tomar una cápsula menos.
   - q: ¿Por qué no aparecen precios?
     a: >-
@@ -398,6 +399,6 @@ Un magnesio complex mezcla varias sales: citrato, bisglicinato, malato, taurato 
 
 Esa proporción sirve para comprobar etiquetas. Si un producto declara los mg de cada sal, multiplica cada cifra por su porcentaje y suma: si el magnesio que anuncia es claramente mayor, lleva otra forma, normalmente óxido, o la cifra está mal. Lo hemos hecho con los tres productos que declaran sus sales: dos cuadran (NUTRALIE y Aldous Bio) y uno no (WeightWorld). N2 solo da el total, y tampoco cuadra del todo.
 
-## Por qué casi todos pasan del límite
+## Por qué todos pasan del límite
 
-La EFSA considera seguros hasta 250 mg de magnesio al día desde suplementos, porque por encima aumentan las heces blandas, sobre todo con el citrato. Siete de los ocho productos superan esa cifra a la dosis que recomiendan, entre 333 y 440 mg. No es peligroso para una persona sana con riñones normales, pero tampoco aporta más: lo que no se absorbe se elimina. Si tu complex da más de 250 mg, toma una cápsula menos.
+La EFSA considera seguros hasta 250 mg de magnesio al día desde suplementos, porque por encima aumentan las heces blandas, sobre todo con el citrato. Los ocho productos superan esa cifra a la dosis máxima que recomiendan, entre 302 y 440 mg; solo NUTRALIE indica también una dosis menor, de unos 200 mg. No es peligroso para una persona sana con riñones normales, pero tampoco aporta más: lo que no se absorbe se elimina. Si tu complex da más de 250 mg, toma una cápsula menos.
