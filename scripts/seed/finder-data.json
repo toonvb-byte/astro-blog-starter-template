@@ -1820,14 +1820,7 @@
         }
       ],
       "source": "https://www.medino.com/product/solgar-l-theanine-150mg-60-capsules",
-      "offers": {
-        "ES": [
-          {
-            "id": 20020,
-            "label": "medino.com"
-          }
-        ]
-      },
+      "offers": {},
       "names": {
         "en": "L-theanine 150 mg",
         "es": "L-teanina 150 mg",
@@ -1974,12 +1967,6 @@
             "label": "amazon.es"
           }
         ],
-        "DE": [
-          {
-            "id": 20025,
-            "label": "mccabespharmacy.com"
-          }
-        ],
         "UK": [
           {
             "id": 20118,
@@ -2095,12 +2082,6 @@
             "id": 20084,
             "label": "amazon.es"
           }
-        ],
-        "DE": [
-          {
-            "id": 20030,
-            "label": "elcorteingles.es"
-          }
         ]
       },
       "names": {
@@ -2194,12 +2175,6 @@
           {
             "id": 20087,
             "label": "amazon.es"
-          }
-        ],
-        "DE": [
-          {
-            "id": 20033,
-            "label": "hsnstore.com"
           }
         ]
       },
@@ -3422,7 +3397,7 @@
     },
     {
       "id": "ne-coenzym-q10",
-      "brand": "natural elements",
+      "brand": "ZeinPharma",
       "name": "Coenzym Q10",
       "dose": {
         "en": "1–2 capsules a day",
@@ -3438,10 +3413,10 @@
         {
           "i": "coq10",
           "amt": 200,
-          "form": "from yeast fermentation (at 2 capsules)"
+          "form": "from fermentation (at 2 capsules)"
         }
       ],
-      "source": "https://www.vitalabo.com/natural-elements/coenzyme-q10",
+      "source": "https://www.zeinpharma.de/Coenzym-Q10-Kapseln-100-mg/12135-13201",
       "checked": "2026-10-20",
       "offers": {
         "DE": [

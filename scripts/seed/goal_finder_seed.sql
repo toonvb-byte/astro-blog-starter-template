@@ -725,7 +725,7 @@ INSERT OR REPLACE INTO product_ingredients VALUES (5046, (SELECT id FROM ingredi
 INSERT OR REPLACE INTO product_markets VALUES (5046, 'DE', 'verified', '2026-10-20');
 INSERT OR REPLACE INTO product_markets VALUES (5046, 'ES', 'likely', '2026-10-20');
 DELETE FROM product_notes WHERE product_id=5046;
-INSERT OR REPLACE INTO products (id, brand, name, ingredient_id, pack_label, vegan, verified, source_url, label_partial, excluded_reason) VALUES (5047, 'natural elements', 'Coenzym Q10', (SELECT id FROM ingredients WHERE slug='coq10'), '120 caps', 1, 0, 'https://www.vitalabo.com/natural-elements/coenzyme-q10', 0, NULL);
+INSERT OR REPLACE INTO products (id, brand, name, ingredient_id, pack_label, vegan, verified, source_url, label_partial, excluded_reason) VALUES (5047, 'ZeinPharma', 'Coenzym Q10', (SELECT id FROM ingredients WHERE slug='coq10'), '120 caps', 1, 0, 'https://www.zeinpharma.de/Coenzym-Q10-Kapseln-100-mg/12135-13201', 0, NULL);
 INSERT OR REPLACE INTO product_i18n (product_id, locale, slug, display_name, dose_label) VALUES (5047, 'en', 'ne-coenzym-q10', 'Coenzym Q10', '1–2 capsules a day');
 INSERT OR REPLACE INTO product_i18n (product_id, locale, slug, display_name, dose_label) VALUES (5047, 'es', 'ne-coenzym-q10', 'Coenzym Q10', '1–2 cápsulas al día');
 INSERT OR REPLACE INTO product_ingredients VALUES (5047, (SELECT id FROM ingredients WHERE slug='coq10'), 200, 'from yeast fermentation (at 2 capsules)');
