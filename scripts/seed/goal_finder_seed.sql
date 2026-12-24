@@ -456,7 +456,7 @@ INSERT OR REPLACE INTO product_markets VALUES (5013, 'DE', 'likely', '2026-10-15
 DELETE FROM product_notes WHERE product_id=5013;
 INSERT INTO product_notes (product_id, locale, text) VALUES (5013, 'en', 'Retailer states 500 mg per capsule — unusual for KSM-66 (normally 300 or 600 mg). Recheck the label.');
 INSERT INTO product_notes (product_id, locale, text) VALUES (5013, 'es', 'La tienda indica 500 mg por cápsula, poco habitual en KSM-66 (normalmente 300 o 600 mg). Revisar etiqueta.');
-INSERT OR REPLACE INTO products (id, brand, name, ingredient_id, pack_label, vegan, verified, source_url, label_partial, excluded_reason) VALUES (5014, 'Solgar', 'L-Theanine 150 mg', (SELECT id FROM ingredients WHERE slug='l_theanine'), '60 caps', 1, 0, 'https://www.medino.com/product/solgar-l-theanine-150mg-60-capsules', 0, NULL);
+INSERT OR REPLACE INTO products (id, brand, name, ingredient_id, pack_label, vegan, verified, source_url, label_partial, excluded_reason) VALUES (5014, 'Solgar', 'L-Theanine 150 mg', (SELECT id FROM ingredients WHERE slug='l_theanine'), '60 caps', 1, 0, 'https://www.medino.com/product/solgar-l-theanine-150mg-60-capsules', 0, 'Discontinued at the shop we linked to; not found in stock in Spain (24 Dec 2026).');
 INSERT OR REPLACE INTO product_i18n (product_id, locale, slug, display_name, dose_label) VALUES (5014, 'en', 'solgar-l-theanine', 'L-Theanine 150 mg', '2 capsules a day');
 INSERT OR REPLACE INTO product_i18n (product_id, locale, slug, display_name, dose_label) VALUES (5014, 'es', 'solgar-l-theanine', 'L-Theanine 150 mg', '2 cápsulas al día');
 INSERT OR REPLACE INTO product_ingredients VALUES (5014, (SELECT id FROM ingredients WHERE slug='l_theanine'), 300, 'Suntheanine');
@@ -731,3 +731,8 @@ INSERT OR REPLACE INTO product_i18n (product_id, locale, slug, display_name, dos
 INSERT OR REPLACE INTO product_ingredients VALUES (5047, (SELECT id FROM ingredients WHERE slug='coq10'), 200, 'from yeast fermentation (at 2 capsules)');
 INSERT OR REPLACE INTO product_markets VALUES (5047, 'DE', 'verified', '2026-10-20');
 DELETE FROM product_notes WHERE product_id=5047;
+INSERT OR REPLACE INTO products (id, brand, name, ingredient_id, pack_label, vegan, verified, source_url, label_partial, excluded_reason) VALUES (5048, 'HSN (Essential Series)', 'L-Teanina 250 mg', (SELECT id FROM ingredients WHERE slug='l_theanine'), '120 caps', 1, 0, 'https://www.hsnstore.com/marcas/essential-series/l-teanina-250mg-120-veg-caps', 0, NULL);
+INSERT OR REPLACE INTO product_i18n (product_id, locale, slug, display_name, dose_label) VALUES (5048, 'en', 'hsn-l-teanina', 'L-Teanina 250 mg', '1 capsule a day');
+INSERT OR REPLACE INTO product_i18n (product_id, locale, slug, display_name, dose_label) VALUES (5048, 'es', 'hsn-l-teanina', 'L-Teanina 250 mg', '1 cápsula al día');
+INSERT OR REPLACE INTO product_ingredients VALUES (5048, (SELECT id FROM ingredients WHERE slug='l_theanine'), 250, 'from green tea leaf extract');
+INSERT OR REPLACE INTO product_markets VALUES (5048, 'ES', 'verified', '2026-12-24');
