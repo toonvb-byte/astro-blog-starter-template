@@ -12,19 +12,19 @@
     "en": {
       "name": "Ashwagandha",
       "aka": "Withania somnifera, winter cherry, KSM-66, Sensoril",
-      "desc": "Root (sometimes leaf) extract of an Ayurvedic plant, sold for stress and sleep. Trials use 300–600 mg of extract a day for 8–12 weeks. Rare cases of liver injury have been reported; Denmark banned it in supplements and the Netherlands has proposed banning the leaf.",
+      "desc": "Root (sometimes leaf) extract of an Ayurvedic plant, sold for stress and sleep. Trials use 300–600 mg of extract a day for 8–12 weeks. Rare cases of liver injury have been reported; Denmark banned it in supplements; the Netherlands withdrew a draft ban on the leaf in December 2026.",
       "facts": ["UK (FSA): under safety review; pregnant women and people with liver conditions are advised to avoid it", "Germany (BfR, 2024): no safe daily amount could be derived", "Not in pregnancy or with thyroid conditions"]
     },
     "es": {
       "name": "Ashwagandha",
       "aka": "Withania somnifera, ginseng indio, KSM-66, Sensoril",
-      "desc": "Extracto de raíz (a veces de hoja) de una planta ayurvédica que se vende para el estrés y el sueño. Los ensayos usan 300–600 mg de extracto al día durante 8–12 semanas. Se han descrito casos raros de daño hepático; Dinamarca la prohibió en suplementos y Países Bajos ha propuesto prohibir la hoja.",
+      "desc": "Extracto de raíz (a veces de hoja) de una planta ayurvédica que se vende para el estrés y el sueño. Los ensayos usan 300–600 mg de extracto al día durante 8–12 semanas. Se han descrito casos raros de daño hepático; Dinamarca la prohibió en suplementos; Países Bajos retiró en diciembre de 2026 su proyecto para prohibir la hoja.",
       "facts": ["Alemania (BfR, 2024): no se pudo establecer una cantidad diaria segura", "No apta en el embarazo ni con enfermedades del tiroides"]
     },
     "de": {
       "name": "Ashwagandha",
       "aka": "Withania somnifera, Schlafbeere, Winterkirsche, KSM-66, Sensoril",
-      "desc": "Wurzel- (teils Blatt-)Extrakt einer ayurvedischen Pflanze, verkauft gegen Stress und für den Schlaf. Studien verwenden 300–600 mg Extrakt pro Tag über 8–12 Wochen. Es gibt seltene Berichte über Leberschäden; Dänemark hat Ashwagandha in Nahrungsergänzungsmitteln verboten, die Niederlande wollen das Blatt verbieten.",
+      "desc": "Wurzel- (teils Blatt-)Extrakt einer ayurvedischen Pflanze, verkauft gegen Stress und für den Schlaf. Studien verwenden 300–600 mg Extrakt pro Tag über 8–12 Wochen. Es gibt seltene Berichte über Leberschäden; Dänemark hat Ashwagandha in Nahrungsergänzungsmitteln verboten, die Niederlande haben ihren Entwurf für ein Verbot der Blätter im Dezember 2026 zurückgezogen.",
       "facts": ["Deutschland (BfR, 2024): Eine sichere Tagesmenge ließ sich nicht ableiten", "Nicht in der Schwangerschaft oder bei Schilddrüsenerkrankungen"]
     }
   },
