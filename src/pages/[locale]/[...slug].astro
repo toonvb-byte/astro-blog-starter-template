@@ -14,6 +14,7 @@
  *   /es/mejores/{slug}/ · /de/vergleich/{slug}/ → ranking
  *   /es/marcas/ · /de/marken/      → brand index (only locales with brand pages)
  *   /es/marcas/{slug}/ · /de/marken/{slug}/ → brand page
+ *   /en/launch-a-supplement/ · /es/lanzar-un-suplemento/ · /de/supplement-marke-gruenden/ (+ /{slug}/) → launch guide chapters
  *   /{locale}/{prices|compare}/    → coming soon (build steps 3–5)
  *   /{locale}/legal/…              → legal pages
  */
@@ -38,16 +39,19 @@ import { getBrands, brandLocale, brandSlug, type Brand } from "../../lib/brands"
 import BrandView from "../../views/Brand.astro";
 import BrandsIndex from "../../views/BrandsIndex.astro";
 import { getNews, newsLocale, newsSlug, type NewsItem } from "../../lib/news";
+import { getChapters, chapterLocale, chapterPath, type Chapter } from "../../lib/launch";
+import LaunchView from "../../views/Launch.astro";
 import NewsIndex from "../../views/NewsIndex.astro";
 import NewsItemView from "../../views/NewsItem.astro";
 
 type Props =
-	| { kind: RouteKey | "rankings" | "brands"; guide?: undefined; hub?: undefined; ranking?: undefined; item?: undefined; brand?: undefined }
-	| { kind: "brand"; brand: Brand; guide?: undefined; hub?: undefined; ranking?: undefined; item?: undefined }
-	| { kind: "article"; guide: Guide; hub?: undefined; ranking?: undefined; item?: undefined; brand?: undefined }
-	| { kind: "hub"; hub: Hub; guide?: undefined; ranking?: undefined; item?: undefined; brand?: undefined }
-	| { kind: "ranking"; ranking: Ranking; guide?: undefined; hub?: undefined; item?: undefined; brand?: undefined }
-	| { kind: "newsItem"; item: NewsItem; guide?: undefined; hub?: undefined; ranking?: undefined; brand?: undefined };
+	| { kind: RouteKey | "rankings" | "brands"; guide?: undefined; hub?: undefined; ranking?: undefined; item?: undefined; brand?: undefined; chapter?: undefined }
+	| { kind: "brand"; brand: Brand; guide?: undefined; hub?: undefined; ranking?: undefined; item?: undefined; chapter?: undefined }
+	| { kind: "article"; guide: Guide; hub?: undefined; ranking?: undefined; item?: undefined; brand?: undefined; chapter?: undefined }
+	| { kind: "hub"; hub: Hub; guide?: undefined; ranking?: undefined; item?: undefined; brand?: undefined; chapter?: undefined }
+	| { kind: "ranking"; ranking: Ranking; guide?: undefined; hub?: undefined; item?: undefined; brand?: undefined; chapter?: undefined }
+	| { kind: "newsItem"; item: NewsItem; guide?: undefined; hub?: undefined; ranking?: undefined; brand?: undefined; chapter?: undefined }
+	| { kind: "launch"; chapter: Chapter; guide?: undefined; hub?: undefined; ranking?: undefined; item?: undefined; brand?: undefined };
 
 export const getStaticPaths = (async () => {
 	const pages = LOCALES.flatMap((locale) =>
@@ -87,11 +91,15 @@ export const getStaticPaths = (async () => {
 		params: { locale: newsLocale(item), slug: `${ROUTES.news[newsLocale(item)]}/${newsSlug(item)}` },
 		props: { kind: "newsItem" as const, item },
 	}));
-	return [...pages, ...articles, ...hubs, ...rankingIndexes, ...rankings, ...brandIndexes, ...brands, ...news];
+	const launch = (await getChapters()).map((chapter) => ({
+		params: { locale: chapterLocale(chapter), slug: chapterPath(chapter) },
+		props: { kind: "launch" as const, chapter },
+	}));
+	return [...pages, ...articles, ...hubs, ...rankingIndexes, ...rankings, ...brandIndexes, ...brands, ...news, ...launch];
 }) satisfies GetStaticPaths;
 
 const locale = Astro.params.locale as Locale;
-const { kind, guide, hub, ranking, item, brand } = Astro.props as Props;
+const { kind, guide, hub, ranking, item, brand, chapter } = Astro.props as Props;
 ---
 {kind === "guides" && <GuidesIndex locale={locale} />}
 {kind === "article" && guide && <Article locale={locale} guide={guide} />}
@@ -106,5 +114,6 @@ const { kind, guide, hub, ranking, item, brand } = Astro.props as Props;
 {kind === "glossary" && <Glossary locale={locale} />}
 {kind === "news" && <NewsIndex locale={locale} />}
 {kind === "newsItem" && item && <NewsItemView locale={locale} item={item} />}
+{kind === "launch" && chapter && <LaunchView locale={locale} chapter={chapter} />}
 {(kind === "prices" || kind === "compare") && <ComingSoon locale={locale} which={kind} />}
 {(kind === "privacy" || kind === "cookies" || kind === "imprint" || kind === "disclosure") && <Legal locale={locale} which={kind} />}

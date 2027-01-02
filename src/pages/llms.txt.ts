@@ -5,6 +5,7 @@ import { getHubs, hubUrl, hubLocale } from "../lib/hubs";
 import { getRankings, rankingUrl, rankingLocale } from "../lib/rankings";
 import { getBrands, brandLocale, brandUrl } from "../lib/brands";
 import { getNews, newsUrl, newsLocale } from "../lib/news";
+import { chapterLocale, chapterUrl, getChapters } from "../lib/launch";
 import { SITE_NAME, SITE_URL } from "../lib/site";
 import { loadLegalStatus, countryName, STATUS_LABEL } from "../lib/rehype-country-status.mjs";
 import { loadMaxLevels } from "../lib/rehype-max-levels.mjs";
@@ -100,6 +101,13 @@ export const GET: APIRoute = async () => {
 		if (!list.length) continue;
 		lines.push("", `## Guides — ${LANG[l] ?? l}`, "");
 		for (const g of list) lines.push(`- [${g.data.title}](${abs(guideUrl(g))}): ${g.data.description.replace(/\s+/g, " ").trim()}`);
+	}
+	const chapters = await getChapters();
+	for (const l of LOCALES) {
+		const list = chapters.filter((c) => chapterLocale(c) === l);
+		if (!list.length) continue;
+		lines.push("", `## Launching a supplement brand — ${LANG[l] ?? l}`, "");
+		for (const c of list) lines.push(`- [${c.data.title}](${abs(chapterUrl(c))}): ${c.data.description}`);
 	}
 	return new Response(lines.join("\n") + "\n", { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 };

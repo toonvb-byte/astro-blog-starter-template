@@ -1,5 +1,6 @@
 ---
 import { ALL_LANGUAGES, LOCALES, brandsIndexPath, path, rankingsIndexPath, type Locale } from "../i18n/config";
+import { getChapters, chapterUrl } from "../lib/launch";
 import { useT } from "../i18n/ui";
 import { AMAZON_MARKET_BY_LOCALE, AMAZON_STATEMENT, GA_ENABLED, amazonLive } from "../lib/site";
 
@@ -11,6 +12,8 @@ const guides = path(locale, "guides");
 const year = new Date().getFullYear();
 const rankingsIndex = rankingsIndexPath(locale);
 const brandsIndex = brandsIndexPath(locale);
+// The launch guide is linked from the footer only, and only once it is published.
+const launchStart = (await getChapters(locale)).find((c) => c.data.chapterKey === "overview");
 const langName = (c: string) => ALL_LANGUAGES.find((l) => l.code === c)?.name ?? c;
 // Amazon's required sentence on every page of a language whose shop links go to a tagged Amazon store
 const amazonLine = amazonLive(AMAZON_MARKET_BY_LOCALE[locale]) ? AMAZON_STATEMENT[locale] : "";
@@ -36,6 +39,7 @@ const amazonLine = amazonLive(AMAZON_MARKET_BY_LOCALE[locale]) ? AMAZON_STATEMEN
 				<a href={path(locale, "supplements")}>{t("footer.supplements")}</a>
 				<a href={guides}>{t("footer.buying")}</a>
 				<a href={path(locale, "news")}>{t("footer.news")}</a>
+				{launchStart && <a href={chapterUrl(launchStart)}>{t("launch.section")}</a>}
 			</nav>
 			<nav aria-label={t("footer.company")} class="footer-col">
 				<span class="head">{t("footer.company")}</span>

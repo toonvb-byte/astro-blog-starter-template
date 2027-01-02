@@ -66,6 +66,12 @@ export const brandsIndexPath = (locale: Locale): string | undefined =>
 export const brandsIndexAlternates = (): Partial<Record<Locale, string>> =>
 	Object.fromEntries(LOCALES.flatMap((l) => (BRAND_BASE[l] ? [[l, `/${l}/${BRAND_BASE[l]}/`]] : [])));
 
+/**
+ * "Launch a supplement" section for people starting a brand (views/Launch.astro).
+ * Kept out of ROUTES so no page is generated while its chapters are drafts.
+ */
+export const LAUNCH_BASE: Record<Locale, string> = { en: "launch-a-supplement", es: "lanzar-un-suplemento", de: "supplement-marke-gruenden" };
+
 export const isLocale = (v: unknown): v is Locale => LOCALES.includes(v as Locale);
 
 /** Absolute path to a page in a given locale, always with trailing slash. */
