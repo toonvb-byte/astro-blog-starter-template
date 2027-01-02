@@ -1,0 +1,154 @@
+---
+/** One chapter of the "Launch a supplement" section. The overview chapter is the section's start page. */
+import { render } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { LOCALES, path, type Locale } from "../i18n/config";
+import { useT, formatDate } from "../i18n/ui";
+import { inlineMd } from "../lib/guides";
+import { chapterAlternates, chapterUrl, getChapters, type Chapter } from "../lib/launch";
+import { SITE_URL } from "../lib/site";
+
+interface Props { locale: Locale; chapter: Chapter }
+const { locale, chapter } = Astro.props;
+const d = chapter.data;
+const t = useT(locale);
+const { Content, headings } = await render(chapter);
+const alternates = await chapterAlternates(chapter);
+const chapters = await getChapters(locale);
+const start = chapters.find((c) => c.data.chapterKey === "overview");
+const next = chapters[chapters.findIndex((c) => c.id === chapter.id) + 1];
+const url = chapterUrl(chapter);
+const updated = d.updatedDate ?? d.publishDate;
+const isStart = chapter.id === start?.id;
+
+const crumbs = [
+	{ name: t("article.home"), href: path(locale) },
+	...(start && !isStart ? [{ name: t("launch.section"), href: chapterUrl(start) }] : []),
+	{ name: isStart ? t("launch.section") : d.name, href: url },
+];
+const toc = [
+	{ slug: "takeaways", text: t("article.takeaways") },
+	...headings.filter((h) => h.depth === 2).map((h) => ({ slug: h.slug, text: h.text })),
+	...(d.faq.length ? [{ slug: "faq", text: t("article.faq") }] : []),
+	{ slug: "sources", text: t("article.sources") },
+];
+const jsonLd: object[] = [
+	{
+		"@context": "https://schema.org",
+		"@type": "Article",
+		headline: d.title,
+		description: d.description,
+		inLanguage: locale,
+		datePublished: d.publishDate.toISOString(),
+		dateModified: updated.toISOString(),
+		author: { "@type": "Person", name: d.author, url: new URL(`${path(locale, "about")}#team`, SITE_URL).href },
+		publisher: { "@id": `${SITE_URL}/#org` },
+		mainEntityOfPage: new URL(url, SITE_URL).href,
+		articleSection: t("launch.section"),
+		citation: d.sources.filter((s) => s.url).map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url })),
+	},
+	...(d.faq.length
+		? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: d.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }]
+		: []),
+];
+---
+<Base locale={locale} title={d.title} description={d.description} alternates={alternates} ogType="article" breadcrumbs={crumbs} jsonLd={jsonLd}>
+	<div class="container">
+		<nav aria-label="Breadcrumb" class="crumbs">
+			<ol>{crumbs.map((c, i) => (i === crumbs.length - 1 ? <li aria-current="page">{c.name}</li> : <li><a href={c.href}>{c.name}</a></li>))}</ol>
+		</nav>
+		<header class="art-head">
+			<span class="eyebrow">{t("launch.section")}</span>
+			<h1 class="h1" style="font-size:clamp(2rem,3.6vw,3rem)">{d.title}</h1>
+			<p class="lead">{d.dek}</p>
+			<div class="byline">
+				<span><span class="muted">{t("article.writtenBy")}</span> <a href={`${path(locale, "about")}#team`}>{d.author}</a></span>
+				<span><span class="muted">{t("launch.checked")}</span> <time datetime={d.checked.toISOString().slice(0, 10)}>{formatDate(d.checked, locale)}</time></span>
+				<span><span class="muted">{t("article.reading")}</span> {d.readingMinutes} min</span>
+				{Object.keys(alternates).length > 1 && (
+					<span>
+						<span class="muted">{t("article.alsoIn")}</span>
+						{LOCALES.filter((l) => l !== locale && alternates[l]).map((l) => <a href={alternates[l]} hreflang={l} lang={l} class="lang-pill">{l.toUpperCase()}</a>)}
+					</span>
+				)}
+			</div>
+			<p role="note" class="art-note">{t("launch.note")}</p>
+		</header>
+
+		{chapters.length > 1 && (
+			<nav aria-label={t("launch.chapters")}>
+				<ol class="chapters">
+					{chapters.map((c, i) => <li><a href={chapterUrl(c)} aria-current={c.id === chapter.id ? "page" : undefined}><span>{i + 1}</span>{c.data.name}</a></li>)}
+				</ol>
+			</nav>
+		)}
+
+		<div class="art-layout">
+			<aside aria-labelledby="toc-h" class="toc">
+				<h2 id="toc-h">{t("article.toc")}</h2>
+				<ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+			</aside>
+			<article class="prose">
+				<section id="takeaways" aria-labelledby="kt-h" class="takeaways">
+					<h2 id="kt-h">{t("article.takeaways")}</h2>
+					<ul>{d.takeaways.map((k) => <li set:html={inlineMd(k)} />)}</ul>
+				</section>
+				<Content />
+				{d.faq.length > 0 && (
+					<section id="faq" aria-labelledby="faq-h">
+						<h2 id="faq-h">{t("article.faq")}</h2>
+						{d.faq.map((f, i) => <details class="faq" open={i === 0}><summary>{f.q}</summary><p>{f.a}</p></details>)}
+					</section>
+				)}
+				{next && <a href={chapterUrl(next)} class="next"><small>{t("launch.next")}</small>{next.data.title}</a>}
+				<section id="sources" aria-labelledby="src-h">
+					<h2 id="src-h">{t("article.sources")}</h2>
+					<ol class="sources">{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener" target="_blank">{s.title}</a> : s.title}</li>)}</ol>
+				</section>
+				<section aria-label={t("article.aboutAuthor")} class="author-box">
+					<span class="avatar" aria-hidden="true"></span>
+					<div><strong>{d.author}</strong>{d.authorBio && <p>{d.authorBio}</p>}</div>
+				</section>
+			</article>
+		</div>
+	</div>
+</Base>
+
+<style>
+	.crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 20px 0 0; margin: 0; font-size: 14px; color: var(--nm-muted); }
+	.crumbs li + li::before { content: "/"; margin-right: 6px; }
+	.art-head { max-width: 820px; padding: 28px 0 32px; display: flex; flex-direction: column; gap: 18px; }
+	.byline { display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 14px; align-items: center; padding-top: 16px; border-top: 1px solid var(--nm-line); }
+	.byline a { font-weight: 600; }
+	.lang-pill { margin-left: 6px; padding: 4px 8px; border: 1px solid var(--nm-line); border-radius: var(--nm-radius-sm); text-decoration: none; font-size: 13px; }
+	.art-note { font-size: 13px; color: var(--nm-deal-ink); background: var(--nm-deal-soft); padding: 10px 14px; border-radius: var(--nm-radius); }
+	.art-layout { display: grid; grid-template-columns: 240px minmax(0, 760px); gap: 56px; padding-bottom: 32px; }
+	.toc { position: sticky; top: 24px; align-self: start; font-size: 14px; }
+	.toc h2 { font-family: var(--nm-font-body); font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--nm-muted); margin-bottom: 10px; }
+	.toc ol { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--nm-line); }
+	.toc a { display: block; padding: 8px 14px; color: var(--nm-ink-2); text-decoration: none; }
+	.toc a:hover { color: var(--nm-accent); }
+	@media (max-width: 900px) {
+		.art-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+		.toc { position: static; background: #fff; border: 1px solid var(--nm-line); border-radius: var(--nm-radius-md); padding: 16px; }
+	}
+	.takeaways { background: var(--nm-accent-soft); border-radius: var(--nm-radius-lg); padding: 24px 28px; }
+	.takeaways h2 { margin-top: 0; font-size: 22px; }
+	.takeaways ul { margin-top: 12px; }
+	.faq { background: #fff; border: 1px solid var(--nm-line); border-radius: var(--nm-radius-md); padding: 0 20px; font-size: 16px; }
+	.faq + .faq { margin-top: 10px; }
+	.faq summary { cursor: pointer; font-weight: 600; min-height: 52px; display: flex; align-items: center; }
+	.faq p { padding-bottom: 16px; color: var(--nm-ink-2); }
+	.sources { font-size: 15px; }
+	.author-box { display: flex; gap: 16px; align-items: flex-start; padding: 24px; background: #fff; border: 1px solid var(--nm-line); border-radius: var(--nm-radius-lg); font-size: 15px; margin-top: 2.5em; }
+	.author-box p { color: var(--nm-ink-2); margin-top: 4px; }
+	.avatar { flex: none; width: 56px; height: 56px; border-radius: 50%; background: var(--nm-accent-soft); }
+	.chapters { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; list-style: none; margin: 0 0 40px; padding: 0; }
+	.chapters a { display: flex; gap: 10px; align-items: baseline; height: 100%; padding: 14px 18px; background: #fff; border: 1px solid var(--nm-line); border-radius: var(--nm-radius-md); text-decoration: none; color: var(--nm-ink); font-weight: 600; }
+	.chapters a:hover, .chapters a[aria-current] { border-color: var(--nm-accent); }
+	.chapters a[aria-current] { background: var(--nm-accent-soft); }
+	.chapters span { color: var(--nm-accent); }
+	.next { display: block; margin-top: 2em; padding: 18px 22px; border: 1px solid var(--nm-line); border-left: 4px solid var(--nm-accent); border-radius: var(--nm-radius-lg); background: #fff; text-decoration: none; color: var(--nm-ink); font-weight: 600; }
+	.next small { display: block; color: var(--nm-accent); font-size: 13px; }
+	@media (max-width: 700px) { .prose :global(table) { display: block; overflow-x: auto; } .prose :global(td), .prose :global(th) { min-width: 130px; } }
+</style>

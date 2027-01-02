@@ -244,4 +244,34 @@ const news = defineCollection({
 	}),
 });
 
-export const collections = { guides, hubs, rankings, brands, news };
+/**
+ * "Launch a supplement" section (for people starting a supplement brand) lives in src/content/launch/{locale}/{url-slug}.mdx.
+ * URL: /en/launch-a-supplement/, /es/lanzar-un-suplemento/, /de/supplement-marke-gruenden/ (LAUNCH_BASE in i18n/config.ts).
+ * The chapter with chapterKey "overview" is the section's start page; the others sit below it. `chapterKey` ties languages together.
+ * Not editable in Keystatic. No links to service providers: sources are official bodies only.
+ */
+const launch = defineCollection({
+	loader: glob({ base: "./src/content/launch", pattern: "**/*.mdx" }),
+	schema: z.object({
+		title: z.string().max(60),
+		description: z.string().max(155),
+		dek: z.string(),
+		/** Short name for the chapter list and breadcrumbs. */
+		name: z.string(),
+		chapterKey: z.enum(["overview", "rules", "taxes", "abroad"]),
+		order: z.number().int(),
+		author: z.string(),
+		authorBio: optionalString,
+		publishDate: z.coerce.date(),
+		updatedDate: optionalDate,
+		/** Date the rules, rates and fees were last checked. Shown on the page. */
+		checked: z.coerce.date(),
+		readingMinutes: z.number().int().positive(),
+		draft: z.boolean().default(false),
+		takeaways: z.array(z.string()).default([]),
+		faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+		sources: z.array(z.object({ title: z.string(), url: optionalString })).min(1),
+	}).superRefine(checkDates),
+});
+
+export const collections = { guides, hubs, rankings, brands, news, launch };
